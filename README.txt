@@ -2,7 +2,7 @@
 ================================
 
 1. Установите зависимости:
-   pip install lxml certifi
+   pip3 install lxml certifi
 
 2. Запустите:
    python3 rss_news.py
